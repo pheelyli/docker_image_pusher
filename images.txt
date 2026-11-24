@@ -1,5 +1,6 @@
 # 立即
 ghcr.io/local-inference-lab/vllm:release-10152026
+pykmsorg/py-kms
 
 # helix-foundry
 ghcr.io/helixdb/foundry-site:0.1.2
