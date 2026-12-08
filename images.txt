@@ -1,16 +1,5 @@
 # 立即
-ghcr.io/local-inference-lab/vllm:release-10152026
-pykmsorg/py-kms
 
-# helix-foundry
-ghcr.io/helixdb/foundry-site:0.1.2
-ghcr.io/helixdb/foundry:0.1.1
-ghcr.io/helixdb/ontology-agent:0.1.0
-ghcr.io/helixdb/helixdb:v0.0.12
-registry.k8s.io/pause:3.10
-chrislusf/seaweedfs:4.47
-mysql:8.0
-postgres:17.11-alpine
 
 # weknora
 wechatopenai/weknora-ui:latest
@@ -30,6 +19,16 @@ clickhouse/clickhouse-server:24.8
 pgsty/minio:RELEASE.2026-08-04T00-00-00Z
 langfuse/langfuse-worker:3
 langfuse/langfuse:3
+
+# helix-foundry
+ghcr.io/helixdb/foundry-site:0.1.2
+ghcr.io/helixdb/foundry:0.1.1
+ghcr.io/helixdb/ontology-agent:0.1.0
+ghcr.io/helixdb/helixdb:v0.0.12
+registry.k8s.io/pause:3.10
+chrislusf/seaweedfs:4.47
+mysql:8.0
+postgres:17.11-alpine
 
 
 
@@ -71,6 +70,8 @@ debian:bookworm-slim
 
 
 #支持私库
+ghcr.io/local-inference-lab/vllm:release-10152026
+pykmsorg/py-kms
 ghcr.io/deeplethe/utopia:0.1.0-rc9
 docker.gitea.com/gitea:28.1.0-rootless
 prom/prometheus:latest
