@@ -2,10 +2,10 @@
 
 
 # weknora
-wechatopenai/weknora-ui:latest
-wechatopenai/weknora-app:latest
-wechatopenai/weknora-sandbox:latest
-wechatopenai/weknora-docreader:latest
+wechatopenai/weknora-ui:main
+wechatopenai/weknora-app:main
+wechatopenai/weknora-sandbox:main
+wechatopenai/weknora-docreader:main
 paradedb/paradedb:v0.25.11-pg17
 redis:7.0-alpine
 busybox:1.36
