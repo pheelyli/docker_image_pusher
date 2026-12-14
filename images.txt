@@ -1,4 +1,5 @@
 # 立即
+vllm/vllm-openai:qwen4
 quay.io/minio/aistor/minio:latest
 
 # weknora
