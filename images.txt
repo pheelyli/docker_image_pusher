@@ -1,5 +1,5 @@
 # 立即
-
+quay.io/minio/aistor/minio:latest
 
 # weknora
 wechatopenai/weknora-ui:main
@@ -16,7 +16,6 @@ qdrant/qdrant:v1.16.2
 dexidp/dex:latest
 paradedb/paradedb:v0.25.11-pg17
 clickhouse/clickhouse-server:24.8
-pgsty/minio:RELEASE.2026-08-04T00-00-00Z
 langfuse/langfuse-worker:3
 langfuse/langfuse:3
 
