@@ -1,6 +1,5 @@
 # 立即
 vllm/vllm-openai:qwen4
-quay.io/minio/aistor/minio:latest
 
 # weknora
 wechatopenai/weknora-ui:main
@@ -70,6 +69,7 @@ debian:bookworm-slim
 
 
 #支持私库
+quay.io/minio/aistor/minio:latest
 ghcr.io/local-inference-lab/vllm:release-10152026
 pykmsorg/py-kms
 ghcr.io/deeplethe/utopia:0.1.0-rc9
